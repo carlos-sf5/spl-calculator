@@ -1,0 +1,9 @@
+{
+  "productos": [
+    {
+      "name": "spl-product",
+      "repositorio": "carlos-sf5/spl-calculator-spl-product",
+      "version": "0.0.0"
+    }
+  ]
+}
